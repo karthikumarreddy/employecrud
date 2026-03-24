@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<services xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="https://ofbiz.apache.org/dtds/services.xsd">
+    
+    <description>EmployeeCrud Services</description>
+    <vendor></vendor>
+    <version>1.0</version>
+
+    <service engine="java" name="createStudent"
+        location="com.vastpro.services.StudentService" invoke="createStudent">
+        <attribute name="studentId" type="String" mode="IN" optional="false"/>
+        <attribute name="name"      type="String" mode="IN" optional="false"/>
+        <attribute name="age"       type="String" mode="IN" optional="false"/>
+        <attribute name="department" type="String" mode="IN" optional="false"/>
+    </service>
+
+    <service engine="java" name="getStudent"
+        location="com.vastpro.services.StudentService" invoke="getStudent">
+        <attribute name="studentId" type="String" mode="IN" optional="false"/>
+    </service>
+
+    <service engine="java" name="updateStudent"
+        location="com.vastpro.services.StudentService" invoke="updateStudent">
+        <attribute name="studentId"  type="String" mode="IN" optional="false"/>
+        <attribute name="name"       type="String" mode="IN" optional="true"/>
+        <attribute name="age"        type="String" mode="IN" optional="true"/>
+        <attribute name="department" type="String" mode="IN" optional="true"/>
+    </service>
+
+    <service engine="java" name="deleteStudent"
+        location="com.vastpro.services.StudentService" invoke="deleteStudent">
+        <attribute name="studentId" type="String" mode="IN" optional="false"/>
+    </service>
+
+</services>
